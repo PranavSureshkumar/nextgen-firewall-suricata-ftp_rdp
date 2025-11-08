@@ -1,0 +1,13 @@
+[Unit]
+Description=Stream Suricata eve.json alerts to systemd journal
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/suricata-json-to-journal.sh
+Restart=always
+User=root
+
+[Install]
+WantedBy=multi-user.target
+

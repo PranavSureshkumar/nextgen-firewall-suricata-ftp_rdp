@@ -1,0 +1,6 @@
+/var/log/
+*.bak
+*.log
+nohup.out
+/etc/suricata/suricata.yaml
+

@@ -1,0 +1,7 @@
+# local.rules — custom Suricata detection (Kali sensor)
+# FTP brute force detection (SID 1000001)
+alert tcp any any -> any 21 (msg:"FTP Brute Force Attempt"; flow:to_server; detection_filter:track by_src, count 5, seconds 60; sid:1000001; rev:1;)
+
+# RDP brute force detection (SID 1000002)
+alert tcp any any -> any 3389 (msg:"RDP Brute Force Attempt"; flow:to_server; detection_filter:track by_src, count 5, seconds 60; sid:1000002; rev:1;)
+
